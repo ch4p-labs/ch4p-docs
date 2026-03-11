@@ -5,6 +5,11 @@ export default {
     preset: "amber",
     accent: "#34d399",
     mode: "dark",
+    fonts: {
+      heading: "Michroma",
+      body: "Inconsolata",
+      code: "JetBrains Mono",
+    },
   },
   navigation: [
     {
