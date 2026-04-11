@@ -8,9 +8,13 @@
     "deploy": "tome deploy"
   },
   "devDependencies": {
-    "@tomehq/cli": "^0.2.5",
-    "@tomehq/theme": "^0.1.0",
+    "@tomehq/cli": "^0.8.0",
+    "@tomehq/theme": "^0.8.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
+  },
+  "dependencies": {
+    "@tomehq/components": "^0.8.0",
+    "@tomehq/core": "^0.8.0"
   }
 }

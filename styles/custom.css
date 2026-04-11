@@ -1,0 +1,38 @@
+/* ── ch4p docs: font + code overrides ──────────────────── */
+
+/* Headings use Michroma (matching landing page) */
+h1, h2, h3, h4, h5, h6,
+[class*="heading"], [class*="title"],
+nav a, .sidebar a {
+  font-family: 'Michroma', sans-serif !important;
+  letter-spacing: 0.03em;
+}
+
+/* Body text uses Inconsolata */
+body, p, li, td, th, dd, dt, blockquote, label, span {
+  font-family: 'Inconsolata', monospace !important;
+}
+
+/* Code blocks use JetBrains Mono */
+code, pre, kbd, samp, [class*="mono"] {
+  font-family: 'JetBrains Mono', monospace !important;
+}
+
+/* ── Code block readability ───────────────────────────── */
+
+/* Force light-enough default text in all code blocks */
+pre code,
+pre code span,
+.shiki span,
+code[data-theme] span {
+  --shiki-dark: initial;
+}
+
+/* Make sure inline code is readable too */
+:not(pre) > code {
+  color: #d4d4d8 !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}

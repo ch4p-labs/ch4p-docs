@@ -4,12 +4,16 @@ export default {
   theme: {
     preset: "amber",
     accent: "#34d399",
-    mode: "dark",
+    mode: "auto",
     fonts: {
       heading: "Michroma",
       body: "Inconsolata",
       code: "JetBrains Mono",
     },
+  },
+  analytics: {
+    provider: "custom",
+    key: "ch4p",
   },
   navigation: [
     {
