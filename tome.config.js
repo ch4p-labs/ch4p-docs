@@ -15,6 +15,7 @@ export default {
     provider: "custom",
     key: "ch4p",
   },
+  ai: { enabled: true },
   navigation: [
     {
       group: "Getting Started",
